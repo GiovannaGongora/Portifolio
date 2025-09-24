@@ -1,0 +1,93 @@
+.containerConteudo {
+  height: 300px;
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* Centraliza verticalmente (itens internos) */
+  justify-content: flex-start;
+  /* Centraliza horizontalmente (itens internos) */
+  margin: 5% auto;
+  /* Centraliza o container na página */
+  background-color: rgb(0, 0, 0);
+  padding: 20px;
+  box-sizing: border-box;
+  /* Garante que padding não altere a largura total */
+  border: 13px solid transparent;
+  /* Borda cinza sólida */
+  border-radius: 10px;
+  border-image: linear-gradient(
+      to bottom,
+      rgb(45, 45, 45),
+      rgb(97, 97, 97),
+      rgb(45, 45, 45)
+    )
+    1;
+}
+.descricao {
+  font-family: Helvetica, sans-serif;
+}
+
+.containerConteudo h3 {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  font-size: 70px;
+  /* Tamanho muito pequeno! Ajuste conforme necessário */
+}
+
+.containerConteudo p {
+  font-family: "VT323", monospace;
+  font-weight: 100;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  font-size: 30px;
+}
+
+.imagem-principal {
+  width: 90%;
+}
+
+.card p {
+  font-size: 15px;
+
+  /* Adicione estas propriedades */
+  word-wrap: break-word;
+  /* Quebra palavras longas */
+  overflow-wrap: break-word;
+  /* Alternativa para melhor suporte */
+  max-width: 100%;
+  /* Garante que não ultrapasse a largura do card */
+}
+
+.imgs {
+  padding: 10%;
+  justify-content: space-between;
+}
+.titulo-projeto {
+  font-family: Helvetica, sans-serif;
+}
+@media (max-width: 500px) {
+  .containerConteudo {
+    width: auto;
+  }
+  .containerConteudo p {
+    font-size: 20px;
+  }
+  .containerConteudo h3 {
+    font-size: 55px;
+  }
+}
+
+@media (max-width: 900px) {
+  .containerConteudo {
+    width: auto;
+  }
+  .containerConteudo p {
+    font-size: 25px;
+  }
+  .containerConteudo h3 {
+    font-size: 60px;
+  }
+}
